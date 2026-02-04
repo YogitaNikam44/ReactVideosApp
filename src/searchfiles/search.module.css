@@ -1,0 +1,30 @@
+.searchbox {
+  position: relative;
+  width: 100%;
+  max-width: 320px;
+}
+
+.searchbox input {
+  width: 100%;
+  padding: 10px 40px 10px 14px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.searchbox input:focus {
+  border-color: #eb9925; 
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+.searchicon {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #6b7280;
+  pointer-events: none; 
+}

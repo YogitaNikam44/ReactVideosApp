@@ -1,0 +1,16 @@
+{
+  "registeredusers": [
+    {
+      "id": "1",
+      "email": "",
+      "password": "",
+      "image": ""
+    },
+    {
+      "id": "9735",
+      "email": "rekha@gmail.com",
+      "password": "123456",
+      "image": "https://images.pexels.com/photos/1704488/pexels-photo-1704488.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+    }
+  ]
+}
